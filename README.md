@@ -12,7 +12,7 @@ All software is available on the [**Releases**](https://github.com/xynova-tech/F
 
 | Release | Version | Description |
 |--------|------|------|
-| [Flex 2 Studio](https://github.com/xynova-tech/Flex2/releases/tag/Studio-V1.01.006) | V 1.01.006 | Flex 2 Studio |
+| [Flex 2 Studio](https://github.com/xynova-tech/Flex2/releases/tag/Studio-V1.1.5) | V 1.1.5 | Flex 2 Studio |
 | [Flex 2 Studio-Linux](https://github.com/xynova-tech/Flex2/releases/tag/Studio-V1.1.1(Linux)) | V 1.1.1 | Flex 2 Studio-Linux |
 | [Flex 2 MCU](https://github.com/xynova-tech/Flex2/releases/tag/MCU-V0.0.98) | V 0.0.98 | Flex 2 MCU |
 | [Flex 2 SDK](https://github.com/xynova-tech/Flex2/releases/tag/SDK-V2.4.0) | V 2.4.0 | Linux x86_64/ARM64 |
